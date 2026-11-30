@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Erdos Problem #985: Certified Finite Half (3 <= p <= 10000)"
+  description: >-
+    Self-contained pure-Init Lean 4.35.0 kernel proof certifying that every odd prime
+    3 <= p <= 10000 admits a prime primitive root q < p, covering and exceeding the
+    McGown-Trevino-Trudgian (2016) GRH threshold p <= 2791 for Erdos Problem #985.
+  authors:
+    - name: "77ig"
+      github: "77ig"
+  license: "MIT"
+  responsible_maintainers:
+    - name: "77ig"
+      github: "77ig"
+
+classification:
+  arxiv:
+    - "math.NT"
+  msc2020:
+    - "11A07"
+    - "11Y11"
+
+sources:
+  - title: "Certified kernel-checked verification of prime primitive roots for all odd primes 3 <= p <= 10000"
+    type: "original-proof"
+    relationship: "other"
+  - title: "Resolving Grosswald's conjecture on GRH (Theorem 1 threshold p <= 2791)"
+    authors:
+      - name: "Kevin McGown"
+      - name: "Enrique Trevino"
+      - name: "Tim Trudgian"
+    id: "https://erdosproblems.com/985"
+    type: "paper"
+    relationship: "background"
+
+status:
+  scope: "Complete pure-Init kernel certification of Erdos985UpTo 10000 (and corollaries for 2791 and 5000)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+  review:
+    status: "self-assessed"
+    reviewers:
+      - "77ig"
+    notes: "Compiled cleanly under Lean 4.35.0 (Init only) and verified with leanchecker."

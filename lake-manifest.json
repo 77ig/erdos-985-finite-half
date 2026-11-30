@@ -1,0 +1,8 @@
+{
+  "version": "1.3.0",
+  "packagesDir": ".lake/packages",
+  "packages": [],
+  "name": "erdos_985_finite_half",
+  "lakeDir": ".lake",
+  "fixedToolchain": false
+}
